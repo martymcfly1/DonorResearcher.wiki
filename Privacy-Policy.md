@@ -6,7 +6,7 @@ Donor Finder operates with a strong commitment to user privacy. Here's what you 
 
 #### NOT Collect
 
-- Information We Do Donor Finder does NOT collect, transmit, or store any personal user data on external servers
+- Donor Finder does NOT collect, transmit, or store any personal user data on external servers
 - No user accounts or registration required
 - No analytics or tracking services
 - No advertising or third-party data sharing
@@ -26,7 +26,7 @@ This data remains on your device and is never transmitted to any external servic
 
 Donor Finder may use third-party AI services (Ollama and Tavily) based on your configuration:
 
-- **Ollama**: If configured, runs entirely locally on your machine
+- **Ollama**: If configured, runs locally on your machine (and may use cloud models if you select them).
 - **Tavily Search**: If configured, API keys are securely encrypted using macOS Keychain and never stored in plain text
 - API keys are transmitted only directly to the respective service providers when you initiate a search
 
