@@ -1,7 +1,5 @@
 # Donor Finder
 
-**Version 1.0.0**
-
 A desktop application for charities to find potential donors using AI-powered research. Generate comprehensive Donor Research reports to identify funding opportunities for your campaigns.
 
 ## Overview
